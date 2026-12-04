@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Dino Abdurahmanovic 👋
+# Building Fast, Production-Grade Web Systems.
 
-### Senior Full-Stack Web Developer — Vue · Nuxt · TypeScript · Laravel · Node.js · Cloudflare Edge
+### Dino Abdurahmanovic · Vue · Nuxt · TypeScript · Laravel · Node.js
 
-**Building high-performance web applications, distributed APIs, edge platforms, and GPU-accelerated browser tools for 8+ years.**
+**Senior Full-Stack Web Developer with 8+ years shipping SaaS platforms, distributed APIs, Cloudflare Edge infrastructure, and GPU-accelerated browser tools.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dino%20Abdurahmanovic-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sultan-dino/)
 [![Email](https://img.shields.io/badge/Email-dino%40goodcode.agency-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dino@goodcode.agency)
