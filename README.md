@@ -20,14 +20,14 @@
 I'm a **Senior Full-Stack Web Developer** with **8+ years of production experience** and **4,800+ GitHub contributions across 80+ repositories** (predominantly private commercial platforms). I take products from architecture to production — spanning modern **Vue 3 / Nuxt 3** frontends, **Laravel** and **TypeScript / Hono** backends, **Supabase / PostgreSQL** data layers, **Cloudflare Workers** edge infrastructure, and specialized **WebGL / GLSL / WebAssembly** browser graphics pipelines.
 
 - **Core strengths:** End-to-end full-stack ownership, legacy-to-modern migrations, Core Web Vitals / Lighthouse performance optimization, API orchestration, and complex frontend engineering.
-- **Looking for:** **Senior Full-Stack Web Developer** roles (Remote / EU) where I can architect scalable products, ship high-craft UX, and work with strong engineering teams.
+- **Looking for:** **Senior Full-Stack Web Developer** roles — **Full-Time Remote (EU) or B2B Contract** — where I can architect scalable products, ship high-craft UX, and work with strong engineering teams.
 - **Note on visibility:** Most of my commercial engineering work lives in private client and product repositories — below is an overview of the production systems I've architected and maintained.
 
 ---
 
 ## Production Experience & Flagship Systems
 
-### 1. Multi-Service Content, Community & Edge Platform — *Digitale Neuordnung (DNO)* `2023 – Present`
+### 1. Multi-Service Content, Community & Edge Platform — *[Digitale Neuordnung (DNO)](https://digitaleneuordnung.de)* `2023 – Present`
 *Full-Stack & Edge Architecture · TypeScript, Hono 4, Nuxt 3, Vue 3, Supabase, Directus, Ghost CMS, Cloudflare Workers*
 
 - **Central Orchestration API (`dno-api`):** Engineered a TypeScript **Hono 4** (Node.js 22+) API server handling bidirectional content, tag, and event synchronization across **Directus, Supabase (PostgreSQL / PLpgSQL), Ghost CMS, Discourse, and Algolia** — alongside SSO/community gateways, GDPR-compliant account lifecycles, **Stripe Checkout**, rate limiting, Zod validation, and transactional email delivery.
@@ -37,7 +37,7 @@ I'm a **Senior Full-Stack Web Developer** with **8+ years of production experien
 
 ---
 
-### 2. Cloud & Browser AI Color Grading Platform — *fylm.ai / Lutify.me* `2018 – Present`
+### 2. Cloud & Browser AI Color Grading Platform — *[fylm.ai](https://fylm.ai) / [Lutify.me](https://lutify.me)* `2018 – Present`
 *Senior Full-Stack & WebGL Engineer · Vue.js, Three.js, GLSL, WebAssembly, Laravel (PHP 8.3), Redis, AWS S3, Adobe CEP*
 
 - **GPU-Accelerated Browser Color Engine:** Built and maintained real-time browser color grading and LUT preview applications using **Vue.js, Three.js, custom GLSL shaders, half-float WebGL rendering pipelines, TensorFlow.js / scikit.js**, and **WebAssembly (Emscripten / LibRaw / ACES EXR)** for in-browser RAW decoding and color transforms.
@@ -55,7 +55,7 @@ I'm a **Senior Full-Stack Web Developer** with **8+ years of production experien
 
 ---
 
-### 4. Agency & Client Web Platforms — *GoodCode (`@goodcodehr`)* `2017 – Present`
+### 4. Agency & Client Web Platforms — *[GoodCode](https://goodcode.agency) (`@goodcodehr`)* `2017 – Present`
 *Full-Stack Web Developer · Nuxt, Vue, Laravel, WordPress, Tailwind CSS, Cloudflare*
 
 - **Dynamic Media & Publishing Portals:** Built SSR **Nuxt + Vue + Tailwind CSS** news/media platforms (e.g., `grheute`) with dynamic layout builders, SSR caching, and editorial workflows.
@@ -88,6 +88,7 @@ I'm a **Senior Full-Stack Web Developer** with **8+ years of production experien
 - **Product-minded engineering:** I care as much about load speed, UX polish, and business conversion goals as I do about clean architecture.
 - **Full-stack ownership:** Comfortable taking a feature from database schema & edge caching through API design, frontend state management, CI/CD, and production observability.
 - **Pragmatic modernization:** Experienced at evolving long-lived production codebases safely without halting delivery.
+- **AI-assisted engineering & DX:** I design multi-repository workspaces, reusable agent rules/skills, and MCP tool integrations to accelerate delivery while maintaining strict architecture and review standards.
 
 ---
 
@@ -95,7 +96,7 @@ I'm a **Senior Full-Stack Web Developer** with **8+ years of production experien
 
 ### Let's Connect
 
-I'm currently open to **Senior Full-Stack Web Developer** opportunities (Vue/Nuxt, TypeScript/Node.js, Laravel, Cloudflare/Supabase).
+Open to **Full-Time Remote (EU)** or **B2B Contract** — **Senior Full-Stack Web Developer** roles (Vue/Nuxt, TypeScript/Node.js, Laravel, Cloudflare/Supabase).
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sultan-dino/)
 [![Email](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dino@goodcode.agency)
